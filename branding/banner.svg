@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#33206F"/><stop offset="0.55" stop-color="#151948"/><stop offset="1" stop-color="#0A0C26"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB547"/><stop offset="0.5" stop-color="#FF3FA4"/><stop offset="1" stop-color="#E02BD6"/>
+    </linearGradient>
+    <linearGradient id="accentFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB547" stop-opacity="0.35"/><stop offset="1" stop-color="#E02BD6" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#A24CFF" stop-opacity="0.45"/><stop offset="1" stop-color="#A24CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="300" cy="360" r="300" fill="url(#glow)"/>
+  <g transform="translate(300 360) scale(0.98) translate(-256 -256)">
+  <!-- globe -->
+  <g fill="none" stroke="#F4F6FF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="256" cy="256" r="172"/>
+    <path d="M84,256 H428"/>
+    <path d="M256,84 V428"/>
+    <path d="M256,84 A84,172 0 0,0 256,428 A84,172 0 0,0 256,84"/>
+    <path d="M114,166 Q256,126 398,166"/>
+    <path d="M114,346 Q256,386 398,346"/>
+  </g>
+  <!-- play route: three nodes joined like a network -->
+  <path d="M196,172 Q300,200 364,256 Q300,312 196,340 Q184,256 196,172 Z" fill="url(#accent)" stroke="#12153A" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M214,214 Q280,232 318,256" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round"/>
+  <g fill="url(#accent)" stroke="#12153A" stroke-width="10">
+    <circle cx="196" cy="172" r="30"/>
+    <circle cx="196" cy="340" r="30"/>
+    <circle cx="364" cy="256" r="34"/>
+  </g>
+  </g>
+  <text x="580" y="388" font-family="Inter" font-weight="800" font-size="128" letter-spacing="-4" fill="#F4F6FF">Any<tspan fill="url(#accent)">Ware</tspan></text>
+  <text x="586" y="456" font-family="Inter" font-weight="600" font-size="36" letter-spacing="5" fill="#AEB4E8">ANYTHING, ANYWHERE</text>
+</svg>
